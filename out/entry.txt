@@ -1,1 +1,0 @@
-I approved it because the variable names sounded confident and the diff was too long to actually read.
